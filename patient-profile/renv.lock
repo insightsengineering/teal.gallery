@@ -7138,20 +7138,23 @@
     },
     "shinybusy": {
       "Package": "shinybusy",
-      "Version": "0.3.3",
+      "Version": "0.4.0",
       "Source": "Repository",
       "Title": "Busy Indicators and Notifications for 'Shiny' Applications",
-      "Authors@R": "c(person(\"Fanny\", \"Meyer\", role = \"aut\"), person(\"Victor\", \"Perrier\", email = \"victor.perrier@dreamrs.fr\", role = c(\"aut\", \"cre\")), person(\"Silex Technologies\", comment = \"https://www.silex-ip.com\", role = \"fnd\"))",
+      "Authors@R": "c( person(\"Dan\", \"Halligan\", role = \"aut\"), person(\"Fanny\", \"Meyer\", role = \"aut\"), person(\"Victor\", \"Perrier\", email = \"victor.perrier@dreamrs.fr\", role = c(\"aut\", \"cre\")), person(\"Silex Technologies\", comment = \"https://www.silex-ip.com\", role = \"fnd\") )",
       "Description": "Add indicators (spinner, progress bar, gif) in your 'shiny' applications to show the user that the server is busy. And other tools to let your users know something is happening (send notifications, reports, ...).",
       "License": "GPL-3",
       "Encoding": "UTF-8",
+      "Depends": [
+        "R (>= 4.0.0)"
+      ],
       "Imports": [
         "htmltools",
         "shiny",
         "jsonlite",
-        "htmlwidgets"
+        "htmlwidgets",
+        "utils"
       ],
-      "RoxygenNote": "7.3.1",
       "URL": "https://github.com/dreamRs/shinybusy, https://dreamrs.github.io/shinybusy/",
       "BugReports": "https://github.com/dreamRs/shinybusy/issues",
       "Suggests": [
@@ -7161,10 +7164,12 @@
         "rmarkdown"
       ],
       "VignetteBuilder": "knitr",
+      "Config/testthat/edition": "3",
+      "Config/roxygen2/version": "8.1.1",
       "NeedsCompilation": "no",
-      "Author": "Fanny Meyer [aut], Victor Perrier [aut, cre], Silex Technologies [fnd] (https://www.silex-ip.com)",
+      "Author": "Dan Halligan [aut], Fanny Meyer [aut], Victor Perrier [aut, cre], Silex Technologies [fnd] (https://www.silex-ip.com)",
       "Maintainer": "Victor Perrier <victor.perrier@dreamrs.fr>",
-      "Repository": "RSPM"
+      "Repository": "CRAN"
     },
     "shinycssloaders": {
       "Package": "shinycssloaders",
